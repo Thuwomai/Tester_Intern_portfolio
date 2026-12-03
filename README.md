@@ -1,62 +1,69 @@
-# Nguyễn Thị Minh Thư — Portfolio Product Owner Intern
+# Nguyễn Thị Minh Thư — Portfolio Tester Intern
 
-Portfolio cá nhân giới thiệu các dự án, kỹ năng và quá trình học tập, phát triển trong lĩnh vực Quản lý sản phẩm (Product Management) và Phân tích nghiệp vụ (Business Analysis).
+Portfolio cá nhân tổng hợp các dự án học tập và thực hành liên quan đến lĩnh vực Kiểm thử phần mềm (Software Testing), tập trung vào kiểm thử thủ công, thiết kế và thực thi test case, xác định lỗi và đánh giá chất lượng phần mềm.
 
-## Định hướng
-- Phân tích yêu cầu (Requirement Analysis)
-- Mô hình hóa quy trình nghiệp vụ (Business Process Modeling)
-- Đặc tả Use Case (Use Case Specification)
-- Tư duy sản phẩm (Product Thinking)
-- Thiết kế UI/UX (Figma)
-- Biểu đồ UML
-- Kiểm thử phần mềm (Software Testing)
-- SQL / REST API / JSON
+## Định hướng và kỹ năng
+
+- Kiểm thử thủ công (Manual Testing)
+- Thiết kế và thực thi Test Case
+- Kiểm thử chức năng (Functional Testing)
+- Kiểm thử tích cực, tiêu cực và trường hợp ngoại lệ (Positive, Negative & Edge Cases)
+- Xác định và báo cáo lỗi (Defect Identification & Reporting)
+- Kiểm thử REST API / JSON
+- SQL và kiểm thử cơ sở dữ liệu
 - Git / GitHub
+- Microsoft Excel và Postman
 
-## Dự án
+## Các dự án
 
-### NEXUS — Nền tảng phân tích đầu tư định lượng chứng khoán
-Dự án nhóm (21 thành viên) | Frontend & Visualization | T8/2026 – Hiện tại
+### NEXUS — Nền tảng phân tích đầu tư định lượng
 
-- Phát triển chức năng Empty State và Error State trên giao diện.
-- Tích hợp API dữ liệu cổ phiếu và chức năng thử lại khi xảy ra lỗi.
-- Triển khai chức năng theo yêu cầu và xây dựng các kịch bản kiểm thử.
-- Viết tài liệu task, báo cáo kiểm thử kèm ảnh chụp minh chứng.
-- Sử dụng Git/GitHub và quy trình Pull Request.
-- Đạt 10/10 điểm đánh giá tổng kết từ Mentor phía doanh nghiệp.
+Dự án nhóm (21 thành viên) | Phát triển giao diện và trực quan hóa | 08/2026 – Hiện tại
 
-### Digital Signature — Hệ thống trình ký và phê duyệt tài liệu điện tử
-Dự án nhóm (3 thành viên) | Backend – Module Xác thực và Phân quyền | T9/2026 – Hiện tại
+- Phát triển các thành phần Empty State và Error State cho giao diện dữ liệu chứng khoán.
+- Thiết kế và thực thi test case cho các tình huống không có dữ liệu, API gặp lỗi và chức năng thử lại (Retry).
+- Kiểm tra và đánh giá khả năng phản hồi của hệ thống trong các tình huống kiểm thử.
+- Ghi nhận kết quả kiểm thử bằng hình ảnh minh họa.
+- Sử dụng Git/GitHub để quản lý phiên bản và phối hợp làm việc thông qua quy trình Merge Request.
 
-- Xây dựng hệ thống hỗ trợ trình ký và phê duyệt tài liệu điện tử.
-- Phát triển chức năng xác thực người dùng (Authentication).
-- Xây dựng cơ chế phân quyền và kiểm soát truy cập (Authorization).
-- Quản lý quyền truy cập các chức năng theo từng đối tượng người dùng.
-- Phối hợp tích hợp module Backend với các thành phần khác thông qua API.
+### LunaBank — Dự án kiểm thử ứng dụng ngân hàng trực tuyến
 
-### Hệ thống quản lý ký túc xá trực tuyến — Đại học Kinh tế Quốc dân
-Dự án nhóm | Phân tích nghiệp vụ & Thiết kế UI/UX | T9/2026 – Hiện tại
+Dự án cá nhân | 09/2026 – 10/2026
 
-- Phân tích yêu cầu và mô hình hóa quy trình nghiệp vụ.
-- Xây dựng sơ đồ Use Case tổng quát và đặc tả Use Case chi tiết phía Sinh viên.
-- Mô hình hóa quy trình đăng ký phòng, gia hạn/trả phòng và ghi/thanh toán hóa đơn điện nước bằng Activity Diagram.
-- Xây dựng các biểu đồ Package, Component và Deployment.
-- Thiết kế giao diện Figma cho các chức năng dành cho sinh viên và ban quản lý ký túc xá.
+- Thực hành kiểm thử thủ công ứng dụng ngân hàng trực tuyến, tập trung vào chức năng đăng nhập.
+- Thiết kế và thực thi test case bao gồm các trường hợp kiểm thử tích cực, tiêu cực và ngoại lệ.
+- Xây dựng tài liệu kiểm thử với các thông tin: mã test case, bước thực hiện, dữ liệu đầu vào, kết quả mong đợi, kết quả thực tế và trạng thái kiểm thử.
+- Phân tích các test case thất bại và xác định vấn đề liên quan đến xác thực đăng nhập và xử lý khi đăng nhập sai nhiều lần.
+- Quản lý test case và kết quả kiểm thử bằng Microsoft Excel.
 
-### LunaBank — Dự án kiểm thử ứng dụng Web
-Dự án cá nhân | T9/2026 – T10/2026
+### Mobile Game Testing — Kiểm thử game Winter Golf
 
-- Thiết kế và thực thi Test Case cho chức năng đăng nhập.
-- Xây dựng các trường hợp kiểm thử Happy Path, Negative và Edge Case.
-- Thực hiện kiểm thử và phát hiện lỗi.
-- Quản lý Test Case và kết quả kiểm thử bằng Microsoft Excel.
+Bài đánh giá thực hành QA | 2026
 
-## Liên kết dự án
+- Thực hiện kiểm thử thủ công các chức năng, luồng chơi và thao tác tương tác của người dùng trên game mobile.
+- Thiết kế và thực thi test case với các trường hợp kiểm thử tích cực, tiêu cực và ngoại lệ.
+- Ghi nhận kết quả thực thi kiểm thử và mô tả các hành vi quan sát được.
+- Quay video quá trình kiểm thử nhằm minh họa thao tác và các tình huống thực thi test.
 
-- **NEXUS:** https://github.com/NicolasWillyam/nexus-fe/tree/feat/add-empty-and-error-states
-- **LunaBank – Test Case:** https://github.com/Thuwomai/LunaBank-Login-Test-Cases/tree/main
-- **Digital Signature:** https://drive.google.com/file/d/1AkdUuEnTjPf2rM6yx4phgDQGHbA3juDO/view?usp=sharing
-- - **Hệ thống quản lý KTX:** https://drive.google.com/file/d/1Ffylich_ghXm6XH6ieuuTpA_eC466L1C/view?usp=sharing
+### Digital Signature Web — Hệ thống ký số điện tử
 
-## Triển khai GitHub Pages
-Repository → Settings → Pages → Deploy from a branch → `main` → `/ (root)` → Save.
+Dự án nhóm (3 thành viên) | Phát triển Backend | 10/2026 – Hiện tại
+
+- Tham gia phát triển hệ thống ký số và phê duyệt tài liệu điện tử.
+- Phụ trách module Xác thực danh tính và Phân quyền người dùng.
+- Tham gia xây dựng chức năng xác thực người dùng và kiểm soát quyền truy cập.
+- Làm việc với cơ chế phân quyền theo vai trò (Role-Based Access Control).
+- Tìm hiểu luồng xác thực, logic hệ thống và cơ chế kiểm soát quyền truy cập.
+
+## Liên kết dự án và tài liệu
+
+- NEXUS: https://github.com/NicolasWillyam/nexus-fe/tree/feat/add-empty-and-error-states
+- LunaBank – Bộ Test Case: https://github.com/Thuwomai/LunaBank-Login-Test-Cases/tree/main
+- Digital Signature Web: https://github.com/tradaviahe99/Digital-signature-web
+- Winter Golf: Bài đánh giá thực hành QA (Tài liệu minh chứng được cung cấp khi có yêu cầu và phù hợp với quy định bảo mật).
+
+## GitHub Pages
+
+Để triển khai portfolio trên GitHub Pages:
+
+Repository → Settings → Pages → Deploy from a branch → Chọn nhánh `main` → Chọn thư mục `/ (root)` → Save.
